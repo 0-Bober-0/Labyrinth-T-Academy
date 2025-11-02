@@ -1,0 +1,1 @@
+Error file read: /tests/cases/2_check_point_validation/maze11.txt

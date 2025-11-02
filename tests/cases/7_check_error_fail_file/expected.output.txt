@@ -1,0 +1,1 @@
+Error file read: /tests/cases/4_check_maze_solving/maze1.txt

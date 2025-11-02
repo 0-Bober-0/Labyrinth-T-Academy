@@ -1,0 +1,1 @@
+Invalid maze dimensions: 0x1. Width and height must be positive.
